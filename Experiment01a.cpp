@@ -2,16 +2,17 @@
 using namespace std;
 int main()
 {
-int arr[5];
-int sum=0,avg=0,i;
-for(i=0;i<5;i++)
+	
+int marks[5];
+for(int i=0;i<5;i++)
 {
-cout<<"Enter element no. "<<i+1<<":";
-cin>>arr[i];
-sum+=arr[i];
+cout<<"Marks of student "<<i+1<<":";
+cin>>marks[i];
 }
-avg=sum/5;
-cout<<"\nSum of elemnts: "<<sum<<endl;
-cout<<"Average of elemnts: "<<avg<<endl;
+cout<<"\n***Marks of students***"<<endl;
+for(int i=0;i<5;i++)
+{
+cout<<"Marks of student "<<i+1<<":"<<marks[i]<<endl;
+}
 return 0;
 }
